@@ -85,5 +85,6 @@ Analysis:
 # Summary/Final Analysis
 
 
-#Resources: PostgreSQL, Dbeaver, Lexicomp, Lexidrug, Claude
+
+# Resources: PostgreSQL, Dbeaver, Lexicomp, Lexidrug, Claude
 
