@@ -10,7 +10,7 @@ Analysis of medication safety, data quality, and prescribing patterns. All of wh
 3. **Prescribing Patterns**: Which medications and drug types are prescribed most often?
 4. **Data Quality**: Are there any duplicates of patient data or other related files?
 5. **Medication Information**: Are Identical drug sets being given to different patient?
-6. **Medication Categorization**: Cam each prescription get a risk level?
+6. **Medication Categorization**: Can each prescription get a risk level?
 
 # Analysis 
 
