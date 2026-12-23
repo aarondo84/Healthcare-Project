@@ -31,7 +31,8 @@ join rx y on x.patient_id = y.patient_id
 where x.patient_id in (2,16,1,9,10,20)
 
   ```
-<img width="459" height="375" alt="image" src="https://github.com/user-attachments/assets/488900e8-a0f0-41f2-8923-5c8123209de4" />
+<img width="1358" height="655" alt="image" src="https://github.com/user-attachments/assets/94777cb4-72d6-43a7-bbce-c52915bfde3d" />
+
 
 Key Findings: 
 -There are 5 patients with potential ddis
