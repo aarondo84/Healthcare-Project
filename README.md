@@ -47,8 +47,13 @@ Key Findings:
 4. Daniel Brown is taking A SNRI antidepressant along with Diazepam which is an benzodiazepine these medications have their own risks of dizziness, drowsiness, impaired coordination, falls in older adults and when combined can make these side effects elavated
 5. Megan Davis taking both meloxicam and trazodone though not a major concern this could lead to increased risk of gastrointestinal bleeding and more bruising
 6. Samantha Garden: same as Megan Davis taking meloxicam and trazodone at the same time.
-Analysis:
+
+
+
 Analysis: 
+-I used SQL to join prescription, appointment, patient and medication records, then self-joined the result to list every drug pair for six selected patients. This produced 18 pairs, which I reviewed for interactions and visualized in Tableau.
+-Interactions should be reviewed by a pharmacist or prescriber especially more severe interactions and follow up appointments should be looked into especially for drugs like warfarin. Moderate interactions if prescribed by PCP at the same time need some monitoring but and possible questions to pharmacists.
+-Limitations: prescriptions does not list if active at the same time which could change what interactions are happening at the same time or if there is any concern for the patient. 
 
 # 2. Medication Safety(Specialty)
   -Find any data to see what doctors are presribing outside their specialty
