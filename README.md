@@ -33,6 +33,8 @@ where x.patient_id in (2,16,1,9,10,20)
   ```
 <img width="1358" height="655" alt="image" src="https://github.com/user-attachments/assets/94777cb4-72d6-43a7-bbce-c52915bfde3d" />
 
+
+
 https://public.tableau.com/app/profile/aaron.do2314/viz/Drugproblem1/DrugInteractionReview?publish=yes
 
 
