@@ -18,8 +18,20 @@ Analysis of medication safety, data quality, and prescribing patterns. All of wh
   -Find major DDIs and see if any need a follow up appointment with PCP.
 
   ```
+  with rx as (select p.patient_id, p.name, a.appointment_date, m.medication_id,  m.name as drug
+from prescription pr
+join appointment a on a.appointment_id = pr.appointment_id
+join patient p     on p.patient_id = a.patient_id
+join medication m  on m.medication_id = pr.medication_id
+)
+select x.patient_id, x.name, x.drug as drug_1, y.drug as drug_2
+from rx x
+join rx y on x.patient_id = y.patient_id
+         and x.medication_id < y.medication_id
+where x.patient_id in (2,16,1,9,10,20)
 
   ```
+<img width="459" height="375" alt="image" src="https://github.com/user-attachments/assets/488900e8-a0f0-41f2-8923-5c8123209de4" />
 
 Key Findings: 
 
