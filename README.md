@@ -34,7 +34,14 @@ where x.patient_id in (2,16,1,9,10,20)
 <img width="459" height="375" alt="image" src="https://github.com/user-attachments/assets/488900e8-a0f0-41f2-8923-5c8123209de4" />
 
 Key Findings: 
-
+-There are 5 patients with potential ddis
+1. Jane Doe is currently on 2 opioids analgesics that can not only produce addictive effects and can cause respiratory depression if taken together
+2. Megan Gold is taking an antiplatelet medication while warfarin is an anticoagulant, when taken together could cause gastrointestinal bleeding, hemorrhage, and more. Can we taken together if advised to do so by PCP.
+3. John Smith has a DDI between ibuprofen and meloxicam since these are both duplicate NSAID medications and could result in gastroinestinal bleeding and kidney injury.
+4. Daniel Brown is taking A SNRI antidepressant along with Diazepam which is an benzodiazepine these medications have their own risks of dizziness, drowsiness, impaired coordination, falls in older adults and when combined can make these side effects elavated
+5. Megan Davis taking both meloxicam and trazodone though not a major concern this could lead to increased risk of gastrointestinal bleeding and more bruising
+6. Samantha Garden: same as Megan Davis taking meloxicam and trazodone at the same time.
+Analysis:
 Analysis: 
 
 # 2. Medication Safety(Specialty)
@@ -45,14 +52,6 @@ Analysis:
   ```
 
 Key Findings: 
--There are 5 patients with potential ddis
-1. Jane Doe is currently on 2 opioids analgesics that can not only produce addictive effects and can cause respiratory depression if taken together
-2. Megan Gold is taking an antiplatelet medication while warfarin is an anticoagulant, when taken together could cause gastrointestinal bleeding, hemorrhage, and more. Can we taken together if advised to do so by PCP.
-3. John Smith has a DDI between ibuprofen and meloxicam since these are both duplicate NSAID medications and could result in gastroinestinal bleeding and kidney injury.
-4. Daniel Brown is taking A SNRI antidepressant along with Diazepam which is an benzodiazepine these medications have their own risks of dizziness, drowsiness, impaired coordination, falls in older adults and when combined can make these side effects elavated
-5. Megan Davis taking both meloxicam and trazodone though not a major concern this could lead to increased risk of gastrointestinal bleeding and more bruising
-6. Samantha Garden: same as Megan Davis taking meloxicam and trazodone at the same time.
-Analysis:
 
 
 # 3. Prescribing Pattern
