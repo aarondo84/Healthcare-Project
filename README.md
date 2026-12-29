@@ -59,6 +59,16 @@ Analysis:
   -Find any data to see what doctors are presribing outside their specialty
 
   ```
+  select pr.prescription_id, d.doctor_id, d.name as doctor,
+       s.name as speciality, m.medication_id, m.name as drug
+from prescription pr
+join appointment a on a.appointment_id = pr.appointment_id
+join doctor d      on d.doctor_id = a.doctor_id
+join speciality s  on s.speciality_id = d.speciality_id
+join medication m  on m.medication_id = pr.medication_id
+join flagged_speciality_medication f
+  on f.speciality_id = s.speciality_id
+ and f.medication_id = m.medication_id;
 
   ```
 
