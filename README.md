@@ -59,6 +59,9 @@ Analysis:
   -Find any data to see what doctors are presribing outside their specialty
 
   ```
+ alter table specialty_medication
+    rename to flagged_speciality_medication;
+    
   select pr.prescription_id, d.doctor_id, d.name as doctor,
        s.name as speciality, m.medication_id, m.name as drug
 from prescription pr
