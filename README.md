@@ -86,10 +86,17 @@ join flagged_speciality_medication f
    ```
 
    <img width="1206" height="963" alt="image" src="https://github.com/user-attachments/assets/7ea5532a-3909-4ee4-aba7-9ffc6392b7e0" />
-
+https://public.tableau.com/app/profile/aaron.do2314/viz/healthcare2_17986780607330/Dashboard1?publish=yes
 
 Key Findings: 
+1.Cardiology specialty prescribing outside scope of practice, Dr. John Doe prescribed hydrocodone and tramadol both pain medications that should be with a separate specialist. Dr. Robert Chen prescribed venlafaxine which is a depression medication along with that diazepam which is usually used for anxiety, seizures and so on.
+2.Ophthalmology specialty prescribing outside scope of practice as well, Dr. David Smith prescribed escitalopram a drug mainly used for depression. Dr. Emily Chen prescribed Lorazepam a medication anxiety along with seizures in some cases and warfarin a blood thinner. 
 
+
+Analysis:
+-I've used sql to create a table along with inserting specific values into to display the flagged medications and then join the tables together to display those flagged medications. I also used tableau to make a dashboard.
+-In a hospital setting prescribing outside the scope of practice can be detrimental since the hospital as a whole has to take liability, patient harm, along with the doctor involved as well. With that this could lead to missed monitoring for patient medications and potential interactions with other drugs. Pharmacists do tend to check for this to see if doctors are prescribing outside of their specialty but its something that constantly happens then that could waste time and resources of the hospital as well.
+-Limitations: in terms of limitations it does not list prescriber DEA for Dr. John Doe a valid dea is needed and having authority to prescribe pain medications. 
 
 # 3. Prescribing Pattern
   -Examine which are the most commonly prescribed medications
