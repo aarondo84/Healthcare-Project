@@ -59,8 +59,7 @@ Analysis:
   -Find any data to see what doctors are presribing outside their specialty
 
   ```
-
-create table flagged_speciality_medication (
+  create table flagged_speciality_medication (
     speciality_id int,
     medication_id int);
 
@@ -84,8 +83,10 @@ join flagged_speciality_medication f
   on f.speciality_id = s.speciality_id
  and f.medication_id = m.medication_id;
     
+   ```
 
-  ```
+   <img width="1206" height="963" alt="image" src="https://github.com/user-attachments/assets/7ea5532a-3909-4ee4-aba7-9ffc6392b7e0" />
+
 
 Key Findings: 
 
