@@ -35,8 +35,6 @@ where x.patient_id in (2,16,1,9,10,20)
 
 
 
-https://public.tableau.com/app/profile/aaron.do2314/viz/Drugproblem1/DrugInteractionReview?publish=yes
-
 
 
 Key Findings: 
@@ -86,7 +84,7 @@ join flagged_speciality_medication f
    ```
 
    <img width="1206" height="963" alt="image" src="https://github.com/user-attachments/assets/7ea5532a-3909-4ee4-aba7-9ffc6392b7e0" />
-https://public.tableau.com/app/profile/aaron.do2314/viz/healthcare2_17986780607330/Dashboard1?publish=yes
+
 
 Key Findings: 
 1.Cardiology specialty prescribing outside scope of practice, Dr. John Doe prescribed hydrocodone and tramadol both pain medications that should be with a separate specialist. Dr. Robert Chen prescribed venlafaxine which is a depression medication along with that diazepam which is usually used for anxiety, seizures and so on.
